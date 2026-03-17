@@ -1,0 +1,18 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Helvetica Neue',sans-serif;background:#F2F2F7;}
+@keyframes pop      {0%{transform:scale(1)}40%{transform:scale(1.12)}100%{transform:scale(1)}}
+@keyframes slideUp  {from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes fadeIn   {from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flame    {0%,100%{transform:scaleY(1) rotate(-2deg)}50%{transform:scaleY(1.12) rotate(2deg)}}
+@keyframes confetti {0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(-80px) rotate(720deg);opacity:0}}
+@keyframes wave     {0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+@keyframes waveBadge{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.04)}}
+.pop      {animation:pop .3s cubic-bezier(.34,1.56,.64,1);}
+.slide-up {animation:slideUp .38s cubic-bezier(.32,.72,0,1);}
+.fade-in  {animation:fadeIn .24s ease both;}
+.speaking {animation:waveBadge 1.4s ease-in-out infinite;}
+input,button,select{font-family:inherit;}
+input:focus,select:focus{outline:none;}
+::-webkit-scrollbar{width:0;}
+input[type=range]{-webkit-appearance:none;height:4px;border-radius:99px;cursor:pointer;}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);}

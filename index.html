@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#007AFF" />
+    <meta name="description" content="連鎖メカニクスで毎日の習慣を自動化するアプリ" />
+
+    <!-- ✅ セキュリティ: Content Security Policy -->
+    <!-- どこからスクリプトや画像を読み込んでいいかをブラウザに教える -->
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self';
+      script-src 'self';
+      style-src 'self';
+      font-src 'self';
+      img-src 'self' data: blob:;
+      connect-src 'self';
+      media-src 'self';
+      worker-src 'self';
+      object-src 'none';
+      base-uri 'self';
+      form-action 'self';
+      frame-ancestors 'none';
+    " />
+
+    <!-- ✅ セキュリティ: クリックジャッキング対策（iframeへの埋め込みを禁止） -->
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+
+    <!-- ✅ セキュリティ: MIMEタイプのスニッフィング対策 -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+
+    <!-- ✅ セキュリティ: リファラー情報を制限（どこから来たか漏れないように） -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- PWA / iOS対応 -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="習慣" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+
+    <!-- OGP（SNSシェア用） -->
+    <meta property="og:title" content="習慣トラッカー - ChainHabit" />
+    <meta property="og:description" content="連鎖メカニクスで毎日の習慣を自動化するアプリ" />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>習慣トラッカー</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
